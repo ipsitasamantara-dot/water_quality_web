@@ -1,0 +1,21 @@
+Disease,Cause,Symptoms,Severity,Prevention,Treatment
+Cholera,Vibrio cholerae,Diarrhea vomiting,High,Clean water,ORS antibiotics
+Typhoid,Salmonella,High fever weakness,High,Hygiene,Antibiotics
+Dysentery,Bacteria/parasite,Bloody diarrhea,Medium,Sanitation,Medication
+E.coli Infection,E.coli,Stomach cramps,Medium,Boiled water,Hydration
+Giardiasis,Giardia,Diarrhea nausea,Medium,Filtered water,Antibiotics
+Cryptosporidiosis,Cryptosporidium,Watery diarrhea,Medium,Water treatment,Medication
+Hepatitis A,Virus,Liver infection,High,Vaccination,Rest fluids
+Leptospirosis,Bacteria,Fever muscle pain,High,Avoid dirty water,Antibiotics
+Skin Infection,Bacteria,Rashes irritation,Low,Clean water,Ointments
+Ear Infection,Bacteria,Pain discharge,Low,Hygiene,Medication
+Eye Infection,Bacteria,Redness itching,Low,Clean water,Drops
+Malaria,Mosquito,Fever chills,High,Control mosquitoes,Drugs
+Dengue,Mosquito,Fever headache,High,No stagnant water,Supportive care
+Diarrhea,Contaminated water,Loose stool,Medium,Boiled water,ORS
+Vomiting,Bacteria,Nausea,Low,Hygiene,Medication
+Flu,Virus,Fever cough,Low,Hygiene,Rest
+Asthma Trigger,Pollution,Breathing issue,Medium,Clean air,Inhaler
+Allergy,Contaminants,Skin reaction,Low,Avoid exposure,Antihistamine
+Typhus,Bacteria,Fever rash,High,Hygiene,Antibiotics
+Tetanus,Bacteria,Muscle stiffness,High,Vaccine,Injection

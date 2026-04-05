@@ -1,0 +1,21 @@
+S_No,Sample,Location,DOC_mg_L,Chlorinity_mg_L,Salinity_ppm,pH,Temperature_C,H2S_mg_L,Result
+1,C-1,Gandhinagar,1.5,100,400,6.5,11,0.0,Safe
+2,C-2,Gajapati Nagar,2.0,120,370,7.2,15,0.0,Safe
+3,C-3,New Bus Stand,1.7,130,120,6.4,20,0.0,Safe
+4,C-4,Old Bus Stand,2.5,260,560,9.6,30,1.0,Not Safe
+5,C-5,Gate Bazaar,2.8,270,520,9.7,32,2.0,Not Safe
+6,S-1,Prem Nagar,3.0,100,2000,10.0,26,0.7,Not Safe
+7,S-2,Gandhi Nagar,4.0,120,435,11.0,28,0.4,Safe
+8,S-3,Yashodha Devi Women College,2.5,180,500,12.0,30,0.0,Safe
+9,S-4,Rama Krishna Nagar,1.3,230,400,7.9,11,0.0,Safe
+10,S-5,Public Tap Water,4.0,200,500,4.5,15,0.2,Moderate
+11,S-6,Ramakrishna Nagar,1.7,270,345,7.0,18,0.1,Safe
+12,S-7,Godavarish Nagar,4.0,265,546,8.0,30,0.3,Moderate
+13,S-8,Chandan Nagar,3.0,238,576,8.0,26,0.4,Moderate
+14,S-9,Ankuli,6.0,287,765,9.0,37,0.6,Not Safe
+15,S-10,Rama Hari Nagar,1.2,294,400,9.0,20,0.0,Safe
+16,S-11,Tulsi Nagar,7.0,275,600,10.0,42,0.9,Not Safe
+17,S-12,Kamapalli,4.0,179,560,11.0,27,0.4,Moderate
+18,S-13,Gayatri Nagar,1.0,199,300,9.0,20,0.2,Safe
+19,S-14,Cooperative Colony,6.0,700,800,11.0,30,0.5,Not Safe
+20,S-15,Ashok Nagar,5.0,678,987,14.0,43,0.6,Not Safe

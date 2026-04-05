@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body onload="loadHistorical()">
+
+<div class="container">
+<div class="sidebar">
+    <h2>AquaAI</h2>
+    <li onclick="go('../index.html')">Dashboard</li>
+</div>
+
+<div class="main">
+    <h2>Historical Database</h2>
+
+    <input type="text" id="search" placeholder="Search Location">
+    <button onclick="filterData()">Search</button>
+
+    <table id="table"></table>
+</div>
+</div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

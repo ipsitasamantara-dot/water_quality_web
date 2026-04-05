@@ -1,0 +1,21 @@
+Name,Type,Role,Impact,Source,Risk Level
+Bacillus,Beneficial,Decomposes organic waste,Improves water quality,Soil,Low
+Nitrosomonas,Beneficial,Converts ammonia to nitrite,Reduces toxicity,Biofilters,Low
+Nitrobacter,Beneficial,Converts nitrite to nitrate,Stabilizes ecosystem,Water,Low
+Lactobacillus,Beneficial,Controls pathogens,Improves health,Natural flora,Low
+Pseudomonas,Beneficial,Degrades pollutants,Water purification,Soil,Low
+E.coli,Harmful,Indicates fecal contamination,Causes illness,Sewage,High
+Salmonella,Harmful,Pathogen,Causes infection,Contaminated water,High
+Vibrio,Harmful,Waterborne bacteria,Cholera risk,Marine water,High
+Clostridium,Harmful,Produces toxins,Severe disease,Soil,High
+Cyanobacteria,Harmful,Algae bloom,Toxic effects,Stagnant water,High
+Giardia,Harmful,Parasite,Diarrhea,Contaminated water,High
+Cryptosporidium,Harmful,Parasite,Gastro issues,Sewage,High
+Enterococcus,Harmful,Fecal indicator,Health risk,Sewage,High
+Aeromonas,Harmful,Infection risk,Disease,Ponds,High
+Staphylococcus,Harmful,Bacterial infection,Health hazard,Human contact,High
+Bacteroides,Harmful,Fecal bacteria,Contamination,Sewage,High
+Micrococcus,Beneficial,Organic breakdown,Neutral effect,Soil,Low
+Actinobacteria,Beneficial,Nutrient cycling,Ecosystem balance,Water,Low
+Rhizobium,Beneficial,Nitrogen fixation,Improves soil,Plants,Low
+Spirulina,Beneficial,Algae,High nutrition,Clean water,Low

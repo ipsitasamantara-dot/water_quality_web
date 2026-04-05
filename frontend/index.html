@@ -1,0 +1,161 @@
+<!-- 
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>AquaAI Predictor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar 
+    <div class="sidebar">
+        <h2>AquaAI</h2>
+        <ul>
+            <li onclick="go('index.html')">Dashboard</li>
+            <li onclick="go('pages/parameters.html')">International Parameters</li>
+            <li onclick="go('pages/microorganisms.html')">Microorganism Role</li>
+            <li onclick="go('pages/diseases.html')">Diseases</li>
+            <li onclick="go('pages/treatment.html')">Treatment</li>
+        </ul>
+    </div>
+
+    <!-- Main 
+    <div class="main">
+
+        <h1>Monitor Water Quality</h1>
+
+        <!-- Stats Cards 
+        <div class="cards">
+            <div class="card">Total Samples<br><span id="total"></span></div>
+            <div class="card">Safe<br><span id="safe"></span></div>
+            <div class="card">Not Safe<br><span id="notSafe"></span></div>
+        </div>
+
+        <!-- Center Buttons 
+        <div class="actions">
+            <div class="action" onclick="go('pages/upload.html')">Upload New Data</div>
+            <div class="action" onclick="go('pages/historical.html')">Historical Database</div>
+            <div class="action" onclick="go('pages/recent.html')">Recent Collection</div>
+        </div>
+
+        <!-- Table 
+        <h2>Recent Data</h2>
+        <table id="table"></table>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html> 
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AquaAI Predictor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="loadDashboard()">
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>AquaAI Predictor</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li onclick="go('pages/parameters.html')">International Parameters</li>
+            <li onclick="go('pages/microorganisms.html')">Microorganism Role</li>
+            <li onclick="go('pages/diseases.html')">Diseases</li>
+            <li onclick="go('pages/treatment.html')">Treatment</li>
+        </ul>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <h2 class="title">Environmental Monitoring Overview</h2>
+
+        <!-- TOP INFO CARD -->
+        <div class="top-card">
+            <div>
+                <span class="tag">Smart Environmental Monitoring & Management</span>
+                <h1>Monitor local pond water quality with AI-supported insights</h1>
+                <p>
+                    This platform combines lab-tested water parameters, location evidence,
+                    and bacterial findings to help identify contamination risk early.
+                </p>
+            </div>
+
+            <div class="info-box">
+                <p><b>Tracked fields</b><br>pH, turbidity, clarity, DO, bacteria</p>
+                <p><b>Coverage</b><br>Images, GPS coordinates, health index</p>
+            </div>
+        </div>
+
+        <!-- STATS -->
+        <div class="stats">
+            <div class="stat-card">
+                <p>Avg Health Index</p>
+                <h2>84/100</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Total Tests Conducted</p>
+               
+                <h2 id="total">--</h2>
+            </div>
+
+            <div class="stat-card red">
+                <p>Contamination Alerts</p>
+               
+                <h2 id="notSafe">--</h2>
+            </div>
+        </div>
+
+        <!-- QUICK ACTIONS -->
+        <h3>Quick Actions</h3>
+        <div class="actions">
+            <div class="action" onclick="go('pages/upload.html')">
+                ➕ Upload New Data
+                <p>Enter new water parameters</p>
+            </div>
+
+            <div class="action" onclick="go('pages/historical.html')">
+                📊 Historical Database
+                <p>View stored records</p>
+            </div>
+
+            <div class="action" onclick="go('pages/recent.html')">
+                ⏱ Recent Collection Data
+                <p>Latest updates</p>
+            </div>
+        </div>
+
+        <!-- DATA CARD -->
+        <h3>Latest Collection Data</h3>
+
+        <div class="data-card">
+            <div class="left">
+                <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64" />
+                
+            </div>
+
+            <div class="right">
+                <div class="row"><span>pH</span><span>--</span></div>
+                <div class="row"><span>Temperature</span><span>--</span></div>
+                <div class="row"><span>Dissolved Oxygen</span><span>--</span></div>
+                <div class="row"><span>Result</span><span id="result">--</span></div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

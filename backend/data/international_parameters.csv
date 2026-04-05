@@ -1,0 +1,21 @@
+Parameter,Safe Range,Moderate Range,Unsafe Range,Unit,Description
+pH,6.5-8.5,5.5-6.4 or 8.6-9.0,<5.5 or >9.0,pH,pH level of water
+Turbidity,0-5,5-10,>10,NTU,Clarity of water
+Dissolved Oxygen,6-10,4-6,<4,mg/L,Oxygen available in water
+Salinity,0-500,500-1500,>1500,ppm,Salt concentration
+Temperature,10-25,25-30,>30,°C,Water temperature
+Chlorinity,0-200,200-400,>400,mg/L,Chloride content
+H2S,0,0-0.5,>0.5,mg/L,Hydrogen sulfide presence
+Clarity,80-100,50-80,<50,%,Water transparency
+BOD,0-3,3-6,>6,mg/L,Biological oxygen demand
+COD,0-10,10-25,>25,mg/L,Chemical oxygen demand
+Nitrate,0-10,10-20,>20,mg/L,Nitrate concentration
+Phosphate,0-0.5,0.5-1,>1,mg/L,Phosphate levels
+Ammonia,0-0.5,0.5-1,>1,mg/L,Ammonia toxicity
+Conductivity,50-500,500-1000,>1000,µS/cm,Water conductivity
+Hardness,50-150,150-300,>300,mg/L,Water hardness
+Alkalinity,50-150,150-300,>300,mg/L,Alkalinity level
+Fluoride,0.5-1.5,1.5-2,>2,mg/L,Fluoride content
+Iron,0-0.3,0.3-1,>1,mg/L,Iron presence
+Lead,0,0-0.01,>0.01,mg/L,Toxic heavy metal
+Arsenic,0,0-0.01,>0.01,mg/L,Toxic contaminant

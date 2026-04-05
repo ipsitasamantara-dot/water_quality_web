@@ -1,0 +1,21 @@
+Issue,Treatment Type,Method,Effectiveness,Cost,Notes
+Low DO,Mechanical,Aeration pump,High,Medium,Increase oxygen
+High Turbidity,Chemical,Alum treatment,High,Low,Clarifies water
+Bacterial Contamination,Chemical,Chlorination,High,Low,Disinfection
+Algae Bloom,Biological,Introduce fish,Medium,Low,Natural control
+Bad Odor,Chemical,Activated carbon,High,Medium,Removes smell
+High pH,Chemical,Add acid,Medium,Low,Balance pH
+Low pH,Chemical,Add lime,Medium,Low,Increase pH
+Heavy Metals,Filtration,RO system,High,High,Removes toxins
+Oil Contamination,Mechanical,Skimming,Medium,Medium,Surface cleaning
+Organic Waste,Biological,Bacteria addition,High,Low,Decomposition
+High Nitrate,Biological,Denitrification,High,Medium,Nitrate removal
+Ammonia,Chemical,Zeolite,High,Medium,Absorption
+Pathogens,UV Treatment,UV light,High,High,No chemicals
+Salinity,Reverse Osmosis,RO filter,High,High,Desalination
+Temperature Control,Mechanical,Cooling system,Medium,High,Regulation
+Sediments,Filtration,Sand filter,High,Medium,Removes particles
+Chlorine Removal,Chemical,Dechlorination,High,Low,Neutralizes chlorine
+Fluoride Removal,Filtration,Activated alumina,High,High,Safe drinking
+Iron Removal,Filtration,Oxidation filter,High,Medium,Removes iron
+BOD Reduction,Biological,Aerobic bacteria,High,Low,Improves quality
